@@ -4,3 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+rayon = "1.8"
+rand = "0.8"
+rand_xoshiro = "0.6"
+
+[profile.release]
+opt-level = 3        # Maximum optimization
+lto = true           # Link Time Optimization (cross-crate optimization)
+codegen-units = 1    # Slower compile time, but faster execution
+panic = "abort"      # Removes stack unwinding overhead
