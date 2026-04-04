@@ -230,6 +230,6 @@ fn main() {
     let probability = (returns as f64) / (num_walks as f64);
 
     println!("Returned:   {} / {}", returns, num_walks);
-    println!("Probability: {:.5}", probability);
+    println!("Probability: {:.6}", probability);
     println!("Elapsed:    {:.2?}", elapsed);
 }
